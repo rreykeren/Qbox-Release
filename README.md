@@ -50,16 +50,18 @@ tema Samudra, Senja, Marun, dan AMOLED Hitam, efek wallpaper Hujan dan Salju, ga
 Cara: Pengaturan, Dukung Q'Box, pindai kode QR, lalu tulis kode perangkat yang tampil di pesan donasi. Fitur terbuka otomatis dalam beberapa detik.
 Fitur lain, seperti radio, sepak bola, adzan, tema Neon Biru, Terang Lembut dan Hutan, kubus, bintang, aurora, dan slideshow, tetap gratis.
 
-## Galeri
+## Cuplikan layar
 
-<p>
-  <img src="Pictures/qbox-home.png" alt="Q'box" width="48%">
-  <img src="Pictures/qbox-ungu-merah.jpg" alt="Q'box" width="48%">
-</p>
-<p>
-  <img src="Pictures/qbox-cyber.jpg" alt="Q'box" width="48%">
-  <img src="Pictures/qbox-retro-games.jpeg" alt="Q'box" width="48%">
-</p>
+Tangkapan layar asli dari TV.
+
+| | |
+|---|---|
+| <img src="screenshots/home.png" alt="Layar utama"><br>**Layar utama** | <img src="screenshots/settings-menu.png" alt="Pengaturan Q'box"><br>**Pengaturan Q'box** |
+| <img src="screenshots/radio-channels.png" alt="Radio dan playlist"><br>**Radio dan playlist** | <img src="screenshots/football-schedule.png" alt="Jadwal sepak bola"><br>**Jadwal sepak bola** |
+| <img src="screenshots/football-fixture.png" alt="Klasemen"><br>**Klasemen** | <img src="screenshots/adzan-setup.png" alt="Jadwal sholat"><br>**Jadwal sholat dan adzan** |
+| <img src="screenshots/theme.png" alt="Pilih tema"><br>**Delapan tema** | <img src="screenshots/set-wallpaper.png" alt="Wallpaper"><br>**Wallpaper dan efek** |
+| <img src="screenshots/set-slideshow.png" alt="Slideshow foto"><br>**Slideshow foto** | <img src="screenshots/theme-automatic.png" alt="Siang dan malam otomatis"><br>**Siang dan malam otomatis** |
+| <img src="screenshots/set-favorit.png" alt="Favorit"><br>**Favorit dan opsi aplikasi** | <img src="screenshots/hiden-apps.png" alt="Aplikasi tersembunyi"><br>**Aplikasi tersembunyi** |
 
 ## Pasang
 
