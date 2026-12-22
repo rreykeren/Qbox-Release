@@ -6,6 +6,12 @@
   <img src="Pictures/qbox-animated-1.gif" alt="Q'box" width="640">
 </p>
 
+<p align="center">
+  <a href="https://github.com/rreykeren/Qbox-Release/releases/latest"><img src="https://img.shields.io/github/v/release/rreykeren/Qbox-Release?label=versi" alt="Versi terbaru"></a>
+  <a href="https://github.com/rreykeren/Qbox-Release/releases"><img src="https://img.shields.io/github/downloads/rreykeren/Qbox-Release/total?label=unduhan" alt="Total unduhan"></a>
+  <img src="https://img.shields.io/badge/Android%20TV-7.0%2B-brightgreen" alt="Android 7.0+">
+</p>
+
 # Q'box
 
 *Dari pembuat DesktopTV.*
