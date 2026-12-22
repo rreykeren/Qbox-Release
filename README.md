@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="Pictures/qbox-textonly.png" alt="Q'box" width="420">
+</p>
+
+<p align="center">
+  <img src="Pictures/qbox-animated-1.gif" alt="Q'box" width="640">
+</p>
+
 # Q'box
 
 Launcher Android TV bergaya XMB (menu silang), dibuat dengan Kotlin dan Jetpack Compose. Ringan (APK sekitar 3 MB), dikendalikan penuh dengan remote D-pad.
@@ -41,6 +49,17 @@ tema Samudra, Senja, Marun, dan AMOLED Hitam, efek wallpaper Hujan dan Salju, ga
 
 Cara: Pengaturan, Dukung Q'Box, pindai kode QR, lalu tulis kode perangkat yang tampil di pesan donasi. Fitur terbuka otomatis dalam beberapa detik.
 Fitur lain, seperti radio, sepak bola, adzan, tema Neon Biru, Terang Lembut dan Hutan, kubus, bintang, aurora, dan slideshow, tetap gratis.
+
+## Galeri
+
+<p>
+  <img src="Pictures/qbox-home.png" alt="Q'box" width="48%">
+  <img src="Pictures/qbox-ungu-merah.jpg" alt="Q'box" width="48%">
+</p>
+<p>
+  <img src="Pictures/qbox-cyber.jpg" alt="Q'box" width="48%">
+  <img src="Pictures/qbox-retro-games.jpeg" alt="Q'box" width="48%">
+</p>
 
 ## Pasang
 
