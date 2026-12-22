@@ -8,7 +8,9 @@
 
 # Q'box
 
-Launcher Android TV bergaya XMB (menu silang), dibuat dengan Kotlin dan Jetpack Compose. Ringan (APK sekitar 3 MB), dikendalikan penuh dengan remote D-pad.
+*Dari pembuat DesktopTV.*
+
+Launcher Android TV bergaya XMB (menu silang), dibuat dengan Kotlin dan Jetpack Compose. Ringan (APK sekitar 4 MB), dikendalikan penuh dengan remote D-pad.
 
 **Unduh:** buka tab [Releases](../../releases) dan ambil file `Qbox-vX.Y-bN.apk` pada rilis terbaru.
 
@@ -42,14 +44,6 @@ Launcher Android TV bergaya XMB (menu silang), dibuat dengan Kotlin dan Jetpack 
 - Menu Pengaturan, Pembaruan: cek, unduh, dan pasang versi terbaru dari halaman rilis ini.
 - Pengecekan otomatis sekali sehari, hanya memberi tahu dan tidak memasang sendiri.
 
-## Dukung Q'box
-
-Sebagian fitur tambahan dibuka dengan donasi minimal Rp10.000 lewat [Saweria](https://saweria.co/qiubox):
-tema Samudra, Senja, Marun, dan AMOLED Hitam, efek wallpaper Hujan dan Salju, gaya mini player Vinyl, kirim foto lewat QR, dan ikon kategori pilihan.
-
-Cara: Pengaturan, Dukung Q'Box, pindai kode QR, lalu tulis kode perangkat yang tampil di pesan donasi. Fitur terbuka otomatis dalam beberapa detik.
-Fitur lain, seperti radio, sepak bola, adzan, tema Neon Biru, Terang Lembut dan Hutan, kubus, bintang, aurora, dan slideshow, tetap gratis.
-
 ## Cuplikan layar
 
 Tangkapan layar asli dari TV.
@@ -80,3 +74,15 @@ Android TV atau perangkat Android dengan Android 7.0 (API 24) atau lebih baru da
 ## Catatan
 
 Repositori ini hanya berisi rilis. Kode sumber bersifat privat.
+
+## Dukung Q'box
+
+Sebagian fitur tambahan dibuka dengan donasi minimal Rp10.000 lewat [Saweria](https://saweria.co/qiubox):
+tema Samudra, Senja, Marun, dan AMOLED Hitam, efek wallpaper Hujan dan Salju, gaya mini player Vinyl, kirim foto lewat QR, dan ikon kategori pilihan.
+
+Cara: Pengaturan, Dukung Q'Box, pindai kode QR, lalu tulis kode perangkat yang tampil di pesan donasi. Fitur terbuka otomatis dalam beberapa detik.
+Fitur lain, seperti radio, sepak bola, adzan, tema Neon Biru, Terang Lembut dan Hutan, kubus, bintang, aurora, dan slideshow, tetap gratis.
+
+---
+
+Copyright © 2026 one9irl
